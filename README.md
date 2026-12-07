@@ -25,6 +25,10 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
+<p align="center">
+  <a href="https://mewster.netlify.app/"><img alt="Play now" src="https://img.shields.io/badge/▶%20PLAY%20NOW-mewster.netlify.app-e08a5b?style=for-the-badge"></a>
+</p>
+
 ## 🚀 Run it
 
 No build step. It is plain HTML, CSS and JS.
