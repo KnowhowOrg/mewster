@@ -30,8 +30,8 @@
 No build step. It is plain HTML, CSS and JS.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mewster-cafe.git
-cd mewster-cafe
+git clone https://github.com/KnowhowOrg/mewster.git
+cd mewster
 npx serve .        # or: python3 -m http.server 8000
 ```
 
